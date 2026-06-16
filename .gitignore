@@ -39,3 +39,12 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# playwright MCP 아티팩트
+.playwright-mcp/
+
+# 스크린샷 (루트 레벨)
+/*.png
+
+# superpowers 플랜 파일
+docs/superpowers/
